@@ -6,13 +6,13 @@ layout(location = 0) out vec4 fragColor;
 layout(std140, binding = 0) uniform buf {
   mat4 qt_Matrix;
   float qt_Opacity;
-  float aspect;
+  vec2 size;
   float time;
 };
 
 void main() {
   // The same ribbon length on a narrow display, not a squeezed one.
-  vec2 p = vec2((qt_TexCoord0.x - 0.5) * aspect, qt_TexCoord0.y);
+  vec2 p = vec2((qt_TexCoord0.x - 0.5) * size.x / size.y, qt_TexCoord0.y);
   float t = time * 0.11;
 
   vec3 color = mix(vec3(0.02, 0.13, 0.42), vec3(0.16, 0.46, 0.88), smoothstep(-0.1, 1.1, p.y + 0.18 * sin(p.x * 1.4 + t)));
