@@ -69,6 +69,33 @@ buttons = [
   { action = "maximize", side = "left", size = 14, image = "titlebar/zoom.svg", image_inactive = "titlebar/inactive.svg", image_hover = "titlebar/zoom-hover.svg" },
 ]
 
+[bar]
+position = "top"
+background = "opaque"
+left = ["omarchy.menu-bar"]
+right = [
+  "omarchy.indicators",
+  "omarchy.tray",
+  "omarchy.camera",
+  "omarchy.keyboard-layout",
+  "omarchy.system-update",
+  "omarchy.agents",
+  "omarchy.bluetooth",
+  "omarchy.audio",
+  "omarchy.network",
+  "omarchy.power",
+  { id = "omarchy.clock", format = "ddd h:mm AP", format_alt = "d MMMM yyyy" },
+]
+
+[dock]
+position = "bottom"
+visibility = "always"
+background = "glassy"
+
+[desktop]
+side = "right"
+icons = [{ id = "disk", label = "Omac HD" }, "home", "trash"]
+
 [shell.bar]
 background = "#f4f4f4"
 background_alpha = 1.0
@@ -83,7 +110,7 @@ size_vertical = 28
 
 [shell.dock]
 icon_size = 56
-apps_icon = "skin-apps"
+apps_icon = "apps"
 background_alpha = 0.75
 background_texture = "stripes(#f7f7f7 #e6e6e6 2)"
 border = "#8a8a8a"
