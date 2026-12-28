@@ -149,6 +149,7 @@ pressed_border = "#2a5aa8"
 pressed_fill_alpha = 0
 pressed_background = "#d6e8ff #7fb2f0 #4d8fe4 #a9dcff 90deg"
 field_border = "#8a8a8a"
+field_focus_border = "#3b78d8"
 field_background = "#ffffff"
 selection_color = "#3b78d8"
 selection_fill_alpha = 0.35
