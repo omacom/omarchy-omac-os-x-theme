@@ -1,5 +1,7 @@
 # Omac OS X
 
+**Omac OS X now ships with Omarchy.** Pick it under _Vintage Machines_ in the theme picker. This repo is archived, and changes happen in [omacom/omarchy](https://github.com/omacom/omarchy/tree/quattro/themes).
+
 Pinstripes, and buttons you may want to lick.
 
 ![The desktop](preview.png)
